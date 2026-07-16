@@ -1,0 +1,43 @@
+=======================================================================
+# Comandos a serem executados se o computador for Linux
+=======================================================================
+
+# 0. Instalar o uv
+curl -LsSf https://astral.sh/uv/install.sh | sh
+
+# ⚠️ Feche e abra o terminal antes de continuar
+
+# 1. Inicializar o projeto (cria o pyproject.toml automaticamente)
+uv init
+
+# 2. Instalar as bibliotecas (o uv já cria o .venv automaticamente)
+uv add pywhatkit
+
+# 3. Ativar o ambiente virtual
+source .venv/bin/activate
+
+# 4. Rodar o projeto
+python whatsapp_sender.py
+
+
+=======================================================================
+# Comandos a serem executados se o computador for Windows
+=======================================================================
+
+# 0. Instalar o uv (rode no PowerShell)
+powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+
+# ⚠️ Feche e abra o terminal antes de continuar
+
+# 1. Inicializar o projeto (cria o pyproject.toml automaticamente)
+uv init
+
+# 2. Instalar as bibliotecas (o uv já cria o .venv automaticamente)
+uv add pywhatkit
+
+# 3. Ativar o ambiente virtual
+.venv\Scripts\activate
+
+# 4. Rodar o projeto
+python whatsapp_sender.py
+
